@@ -2,6 +2,11 @@
   "extends": "expo/tsconfig.base",
   "compilerOptions": {
     "strict": true,
+    "module": "ESNext", // "preserve" hatasını bu satır çözer
+   "moduleResolution": "bundler",
+  "forceConsistentCasingInFileNames": true,
+  "skipLibCheck": true,
+    "baseUrl": ".",
     "paths": {
       "@/*": [
         "./*"
@@ -12,6 +17,8 @@
     "**/*.ts",
     "**/*.tsx",
     ".expo/types/**/*.ts",
-    "expo-env.d.ts"
+    "expo-env.d.ts",
+    "app/**/*.ts", // Eksik olabilir: app klasörünü açıkça belirtmek iyidir
+    "components/**/*.ts"
   ]
 }
